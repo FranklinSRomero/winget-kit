@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "start": "astro preview --host 0.0.0.0 --port ${PORT:-9860}",
+    "start": "node server.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest run",

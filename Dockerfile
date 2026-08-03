@@ -13,5 +13,5 @@ WORKDIR /app
 ENV NODE_ENV=production
 COPY --from=build /app/dist ./dist
 COPY server.mjs ./server.mjs
-EXPOSE 4321
+EXPOSE 9860
 CMD ["node", "server.mjs"]
